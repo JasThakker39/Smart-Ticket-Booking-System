@@ -1,0 +1,519 @@
+No saved data found - started a new system with 5 seats.
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 1
+
+SEAT MAP
+[01]   [02]   [03]   [04]   [05]
+
+Legend: [01] = available seat number, [XX] = booked
+
+Available (5): 1, 2, 3, 4, 5
+Booked    (0): none
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 2
+
+BOOK A TICKET
+Customer name: Asha Rao
+Contact number (10 digits): 9876543210
+You can book up to 3 seats at once.
+Seat number(s), separated by commas e.g. 3,4,5 (press Enter to auto-assign): 3
+Priority (matters only on the waiting list): 1 = Normal, 2 = Senior citizen, 3 = VIP
+Priority [1]: 1
+
+Booking confirmed! Seat 3 is yours.
+  Booking ID   : BK00001
+  Customer     : Asha Rao
+  Contact      : 9876543210
+  Seat number  : 3
+  Status       : CONFIRMED
+  Priority     : NORMAL
+  Created      : 2026-12-15T17:26:53
+  Last updated : 2026-12-15T17:26:53
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 2
+
+BOOK A TICKET
+Customer name: Bala Iyer
+Contact number (10 digits): 91234 56780
+You can book up to 3 seats at once.
+Seat number(s), separated by commas e.g. 3,4,5 (press Enter to auto-assign): 1, 2
+Priority (matters only on the waiting list): 1 = Normal, 2 = Senior citizen, 3 = VIP
+Priority [1]: 1
+
+Booking confirmed! Seats 1, 2 are yours.
+Booking ID  Customer   Contact     Seat  Status     Priority
+----------  ---------  ----------  ----  ---------  --------
+BK00002     Bala Iyer  9123456780  1     CONFIRMED  NORMAL
+BK00003     Bala Iyer  9123456780  2     CONFIRMED  NORMAL
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 2
+
+BOOK A TICKET
+Customer name: Asha Rao
+Contact number (10 digits): 9876543210
+You can book up to 3 seats at once.
+Seat number(s), separated by commas e.g. 3,4,5 (press Enter to auto-assign): 4,5,1
+Priority (matters only on the waiting list): 1 = Normal, 2 = Senior citizen, 3 = VIP
+Priority [1]: 1
+Error: Contact 9876543210 already holds 1 active seat(s); the limit is 3 per contact, so 3 more cannot be added.
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 2
+
+BOOK A TICKET
+Customer name: Chitra Menon
+Contact number (10 digits): 9988776655
+You can book up to 3 seats at once.
+Seat number(s), separated by commas e.g. 3,4,5 (press Enter to auto-assign): 1,4
+Priority (matters only on the waiting list): 1 = Normal, 2 = Senior citizen, 3 = VIP
+Priority [1]: 1
+Error: Seat(s) 1 already booked. Available seats: 4, 5
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 2
+
+BOOK A TICKET
+Customer name: Chitra Menon
+Contact number (10 digits): 9988776655
+You can book up to 3 seats at once.
+Seat number(s), separated by commas e.g. 3,4,5 (press Enter to auto-assign): 4,5
+Priority (matters only on the waiting list): 1 = Normal, 2 = Senior citizen, 3 = VIP
+Priority [1]: 1
+
+Booking confirmed! Seats 4, 5 are yours.
+Booking ID  Customer      Contact     Seat  Status     Priority
+----------  ------------  ----------  ----  ---------  --------
+BK00004     Chitra Menon  9988776655  4     CONFIRMED  NORMAL
+BK00005     Chitra Menon  9988776655  5     CONFIRMED  NORMAL
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 1
+
+SEAT MAP
+[XX]   [XX]   [XX]   [XX]   [XX]
+
+Legend: [01] = available seat number, [XX] = booked
+
+Available (0): none
+Booked    (5): 1, 2, 3, 4, 5
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 2
+
+BOOK A TICKET
+Customer name: Dev Patel
+Contact number (10 digits): 9871234560
+All seats are booked - your request will join the waiting list.
+How many seats do you need? [1]: 2
+Priority (matters only on the waiting list): 1 = Normal, 2 = Senior citizen, 3 = VIP
+Priority [1]: 1
+
+No seats left - 2 request(s) added to the waiting list (2 waiting in total).
+Booking ID  Customer   Contact     Seat  Status   Priority
+----------  ---------  ----------  ----  -------  --------
+BK00006     Dev Patel  9871234560  -     WAITING  NORMAL
+BK00007     Dev Patel  9871234560  -     WAITING  NORMAL
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 2
+
+BOOK A TICKET
+Customer name: Gopal Rao
+Contact number (10 digits): 9700000002
+All seats are booked - your request will join the waiting list.
+How many seats do you need? [1]: 1
+Priority (matters only on the waiting list): 1 = Normal, 2 = Senior citizen, 3 = VIP
+Priority [1]: 3
+
+No seats left - 1 request(s) added to the waiting list (3 waiting in total).
+  Booking ID   : BK00008
+  Customer     : Gopal Rao
+  Contact      : 9700000002
+  Seat number  : - (not assigned)
+  Status       : WAITING
+  Priority     : VIP
+  Created      : 2026-12-15T17:26:53
+  Last updated : 2026-12-15T17:26:53
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 4
+
+WAITING LIST
+Priority list (VIP before SENIOR, then first-come-first-served):
+
+Pos  Booking ID  Customer   Priority
+---  ----------  ---------  --------
+1    BK00008     Gopal Rao  VIP
+
+Normal queue (first-come-first-served):
+
+Pos  Booking ID  Customer
+---  ----------  ---------
+1    BK00006     Dev Patel
+2    BK00007     Dev Patel
+
+Next to receive a released seat: BK00008 (Gopal Rao, VIP)
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 3
+
+CANCEL A BOOKING
+Booking ID: BK00002
+  Booking ID   : BK00002
+  Customer     : Bala Iyer
+  Contact      : 9123456780
+  Seat number  : 1
+  Status       : CONFIRMED
+  Priority     : NORMAL
+  Created      : 2026-12-15T17:26:53
+  Last updated : 2026-12-15T17:26:53
+Cancel this booking? (y/n): y
+
+Booking BK00002 cancelled.
+Seat 1 was given to Gopal Rao (BK00008) from the waiting list.
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 4
+
+WAITING LIST
+Normal queue (first-come-first-served):
+
+Pos  Booking ID  Customer
+---  ----------  ---------
+1    BK00006     Dev Patel
+2    BK00007     Dev Patel
+
+Next to receive a released seat: BK00006 (Dev Patel, NORMAL)
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 5
+
+SEARCH BOOKINGS
+  1 = by booking ID (hash lookup)
+  2 = by booking ID (linear search)
+  3 = by booking ID (binary search)
+  4 = by customer name or contact number
+Search type [1]: 3
+Booking ID: BK00008
+
+Found using binary search:
+  Booking ID   : BK00008
+  Customer     : Gopal Rao
+  Contact      : 9700000002
+  Seat number  : 1
+  Status       : CONFIRMED
+  Priority     : VIP
+  Created      : 2026-12-15T17:26:53
+  Last updated : 2026-12-15T17:26:53
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 5
+
+SEARCH BOOKINGS
+  1 = by booking ID (hash lookup)
+  2 = by booking ID (linear search)
+  3 = by booking ID (binary search)
+  4 = by customer name or contact number
+Search type [1]: 4
+Customer name or contact number: chitra menon
+
+2 booking(s) found:
+Booking ID  Customer      Contact     Seat  Status     Priority
+----------  ------------  ----------  ----  ---------  --------
+BK00004     Chitra Menon  9988776655  4     CONFIRMED  NORMAL
+BK00005     Chitra Menon  9988776655  5     CONFIRMED  NORMAL
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 5
+
+SEARCH BOOKINGS
+  1 = by booking ID (hash lookup)
+  2 = by booking ID (linear search)
+  3 = by booking ID (binary search)
+  4 = by customer name or contact number
+Search type [1]: 2
+Booking ID: BK00099
+Error: No booking found with ID BK00099.
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 6
+
+BOOKING HISTORY
+Customer name or contact (press Enter for all records): 
+Sort by: 1 = time (default), 2 = customer name, 3 = booking ID
+Sort option [1]: 2
+
+10 record(s), sorted by name:
+#   Time                 Action      Booking ID  Customer      Seat  Note
+--  -------------------  ----------  ----------  ------------  ----  ---------------------------------
+1   2026-12-15T17:26:53  BOOKED      BK00001     Asha Rao      3
+2   2026-12-15T17:26:53  BOOKED      BK00002     Bala Iyer     1
+3   2026-12-15T17:26:53  BOOKED      BK00003     Bala Iyer     2
+9   2026-12-15T17:26:53  CANCELLED   BK00002     Bala Iyer     1     seat 1 released
+4   2026-12-15T17:26:53  BOOKED      BK00004     Chitra Menon  4
+5   2026-12-15T17:26:53  BOOKED      BK00005     Chitra Menon  5
+6   2026-12-15T17:26:53  WAITLISTED  BK00006     Dev Patel     -     NORMAL request waiting for a seat
+7   2026-12-15T17:26:53  WAITLISTED  BK00007     Dev Patel     -     NORMAL request waiting for a seat
+8   2026-12-15T17:26:53  WAITLISTED  BK00008     Gopal Rao     -     VIP request waiting for a seat
+10  2026-12-15T17:26:53  PROMOTED    BK00008     Gopal Rao     1     moved from waiting list to seat 1
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 7
+
+REPORTS AND STATISTICS
+  Total seats               : 5
+  Available seats           : 0
+  Booked seats              : 5
+  Confirmed bookings        : 5
+  Cancellations             : 1
+  Waiting-list size         : 2
+    - priority (VIP/SENIOR) : 0
+    - normal                : 2
+  Total booking requests    : 8
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 8
+
+UNDO LAST OPERATION
+Next undo: Cancellation of BK00002 will be reversed (seat 1 restored) and BK00008 returned to the waiting list.
+Undo it? (y/n): y
+Operation undone.
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 4
+
+WAITING LIST
+Priority list (VIP before SENIOR, then first-come-first-served):
+
+Pos  Booking ID  Customer   Priority
+---  ----------  ---------  --------
+1    BK00008     Gopal Rao  VIP
+
+Normal queue (first-come-first-served):
+
+Pos  Booking ID  Customer
+---  ----------  ---------
+1    BK00006     Dev Patel
+2    BK00007     Dev Patel
+
+Next to receive a released seat: BK00008 (Gopal Rao, VIP)
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 2
+
+BOOK A TICKET
+Customer name: Esha Gupta
+Contact number (10 digits): 9812345670
+All seats are booked - your request will join the waiting list.
+How many seats do you need? [1]: 1
+Priority (matters only on the waiting list): 1 = Normal, 2 = Senior citizen, 3 = VIP
+Priority [1]: 1
+
+No seats left - 1 request(s) added to the waiting list (4 waiting in total).
+  Booking ID   : BK00009
+  Customer     : Esha Gupta
+  Contact      : 9812345670
+  Seat number  : - (not assigned)
+  Status       : WAITING
+  Priority     : NORMAL
+  Created      : 2026-12-15T17:26:53
+  Last updated : 2026-12-15T17:26:53
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 8
+
+UNDO LAST OPERATION
+Next undo: Waiting-list request(s) BK00009 will be removed.
+Undo it? (y/n): y
+Operation undone.
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 7
+
+REPORTS AND STATISTICS
+  Total seats               : 5
+  Available seats           : 0
+  Booked seats              : 5
+  Confirmed bookings        : 5
+  Cancellations             : 0
+  Waiting-list size         : 3
+    - priority (VIP/SENIOR) : 1
+    - normal                : 2
+  Total booking requests    : 8
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 3
+
+CANCEL A BOOKING
+Booking ID: bk00099
+Error: No booking found with ID BK00099.
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 2
+
+BOOK A TICKET
+Customer name: R2D2
+  Invalid input: Name may contain only letters, spaces and . ' -
+Customer name: x
+  Invalid input: Name must be 2-50 characters long.
+Customer name: !
+  Invalid input: Name must be 2-50 characters long.
+Too many invalid attempts - returning to the menu.
+
+==================== SMART TICKET BOOKING SYSTEM ====================
+  1. View seats                 6. Booking history
+  2. Book a ticket              7. Reports and statistics
+  3. Cancel a booking           8. Undo last operation
+  4. View waiting list          9. Save data
+  5. Search bookings            0. Save and exit
+======================================================================
+Enter your choice: 0
+Data saved. Goodbye!

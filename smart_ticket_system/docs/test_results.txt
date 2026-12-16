@@ -1,0 +1,199 @@
+test_book_specific_and_auto_seats (tests.test_booking_manager.BookingTests.test_book_specific_and_auto_seats)
+A chosen seat is used; otherwise the lowest free seat is assigned. ... ok
+test_booking_ids_are_unique (tests.test_booking_manager.BookingTests.test_booking_ids_are_unique)
+Every booking receives a different ID. ... ok
+test_duplicate_applies_to_waiting_requests (tests.test_booking_manager.BookingTests.test_duplicate_applies_to_waiting_requests)
+A customer already on the waiting list cannot join it again. ... ok
+test_duplicate_booking_blocked_until_cancelled (tests.test_booking_manager.BookingTests.test_duplicate_booking_blocked_until_cancelled)
+One active booking per contact; allowed again after cancelling. ... ok
+test_duplicate_limit_is_configurable (tests.test_booking_manager.BookingTests.test_duplicate_limit_is_configurable)
+max_active_per_contact=2 allows two bookings but not three. ... ok
+test_invalid_customer_details_rejected (tests.test_booking_manager.BookingTests.test_invalid_customer_details_rejected)
+Bad name, contact or priority creates no booking. ... ok
+test_invalid_seat_numbers_rejected (tests.test_booking_manager.BookingTests.test_invalid_seat_numbers_rejected)
+Seat 0, beyond capacity and non-numeric seats raise InvalidSeatError. ... ok
+test_same_seat_cannot_be_booked_twice (tests.test_booking_manager.BookingTests.test_same_seat_cannot_be_booked_twice)
+Booking a taken seat raises and leaves the system unchanged. ... ok
+test_cancel_accepts_lowercase_id (tests.test_booking_manager.CancellationErrorTests.test_cancel_accepts_lowercase_id)
+IDs are case-insensitive. ... ok
+test_cancel_nonexistent_booking (tests.test_booking_manager.CancellationErrorTests.test_cancel_nonexistent_booking)
+Unknown IDs raise BookingNotFoundError; malformed IDs raise ValidationError. ... ok
+test_cancel_twice_rejected (tests.test_booking_manager.CancellationErrorTests.test_cancel_twice_rejected)
+A booking cannot be cancelled a second time. ... ok
+test_two_threads_cannot_book_the_same_seat (tests.test_booking_manager.ConcurrencyTests.test_two_threads_cannot_book_the_same_seat)
+Many simultaneous requests for one seat -> exactly one succeeds. ... ok
+test_customer_search_returns_copies (tests.test_booking_manager.DefensiveCopyTests.test_customer_search_returns_copies) ... ok
+test_history_returns_copies (tests.test_booking_manager.DefensiveCopyTests.test_history_returns_copies) ... ok
+test_manager_still_works_after_vandalism (tests.test_booking_manager.DefensiveCopyTests.test_manager_still_works_after_vandalism) ... ok
+test_results_of_book_and_cancel_are_copies (tests.test_booking_manager.DefensiveCopyTests.test_results_of_book_and_cancel_are_copies) ... ok
+test_search_returns_a_copy (tests.test_booking_manager.DefensiveCopyTests.test_search_returns_a_copy) ... ok
+test_waiting_list_returns_copies (tests.test_booking_manager.DefensiveCopyTests.test_waiting_list_returns_copies) ... ok
+test_binary_search_still_works_with_gaps_in_ids (tests.test_booking_manager.IdReuseTests.test_binary_search_still_works_with_gaps_in_ids) ... ok
+test_counter_never_decreases_and_survives_reload (tests.test_booking_manager.IdReuseTests.test_counter_never_decreases_and_survives_reload) ... ok
+test_ids_are_never_reused_after_undo (tests.test_booking_manager.IdReuseTests.test_ids_are_never_reused_after_undo)
+An undone booking's ID is retired: the next customer gets a NEW ID. ... ok
+test_auto_assign_count_takes_lowest_free_seats (tests.test_booking_manager.MultiSeatTests.test_auto_assign_count_takes_lowest_free_seats)
+count=3 with seat 2 taken gets seats 1, 3, 4. ... ok
+test_book_several_chosen_seats_at_once (tests.test_booking_manager.MultiSeatTests.test_book_several_chosen_seats_at_once)
+Three chosen seats -> three confirmed bookings with consecutive IDs. ... ok
+test_default_limit_allows_a_family_booking (tests.test_booking_manager.MultiSeatTests.test_default_limit_allows_a_family_booking)
+The default manager lets one contact book several seats. ... ok
+test_full_show_waitlists_the_whole_group_in_order (tests.test_booking_manager.MultiSeatTests.test_full_show_waitlists_the_whole_group_in_order)
+With no free seat every requested seat waits, and seats are released one by one. ... ok
+test_group_input_errors (tests.test_booking_manager.MultiSeatTests.test_group_input_errors)
+Repeated seats, bad seats, empty list, bad or too-large counts are rejected. ... ok
+test_group_is_all_or_nothing (tests.test_booking_manager.MultiSeatTests.test_group_is_all_or_nothing)
+One taken seat in the list rejects the entire group; nothing changes. ... ok
+test_group_survives_save_and_load (tests.test_booking_manager.MultiSeatTests.test_group_survives_save_and_load)
+Every seat of a group is stored and restored. ... ok
+test_not_enough_free_seats_is_refused (tests.test_booking_manager.MultiSeatTests.test_not_enough_free_seats_is_refused)
+Asking for more seats than are free (but not zero) raises with a clear message. ... ok
+test_one_undo_reverses_a_confirmed_group (tests.test_booking_manager.MultiSeatTests.test_one_undo_reverses_a_confirmed_group)
+A single undo removes all seats of the group and restores the ID counter. ... ok
+test_one_undo_reverses_a_waitlisted_group (tests.test_booking_manager.MultiSeatTests.test_one_undo_reverses_a_waitlisted_group)
+Undo removes every waiting request of the group. ... ok
+test_per_contact_seat_limit_counts_every_seat (tests.test_booking_manager.MultiSeatTests.test_per_contact_seat_limit_counts_every_seat)
+Limit 3: a group of 2 then another 2 is refused; 1 more is fine. ... ok
+test_random_operations_keep_system_consistent (tests.test_booking_manager.RandomisedConsistencyTests.test_random_operations_keep_system_consistent)
+500 random books/cancels/undos never break an invariant; full undo restores the start. ... ok
+test_all_three_search_methods_agree (tests.test_booking_manager.SearchAndHistoryTests.test_all_three_search_methods_agree)
+hash, linear and binary search find the same booking. ... ok
+test_customer_lookup_cleans_phone_and_name_the_same_way_everywhere (tests.test_booking_manager.SearchAndHistoryTests.test_customer_lookup_cleans_phone_and_name_the_same_way_everywhere)
++91, spaces and dashes work for both booking search and history filtering. ... ok
+test_find_by_customer_name_or_contact (tests.test_booking_manager.SearchAndHistoryTests.test_find_by_customer_name_or_contact)
+Customers can be found by name (any case) or phone number. ... ok
+test_history_for_customer_and_sorting (tests.test_booking_manager.SearchAndHistoryTests.test_history_for_customer_and_sorting)
+History can be filtered per customer and sorted by name or booking ID. ... ok
+test_history_records_bookings_and_cancellations (tests.test_booking_manager.SearchAndHistoryTests.test_history_records_bookings_and_cancellations)
+History logs each booking and cancellation in order. ... ok
+test_search_missing_and_bad_method (tests.test_booking_manager.SearchAndHistoryTests.test_search_missing_and_bad_method)
+Missing IDs raise BookingNotFoundError with every method; bad method is rejected. ... ok
+test_seat_count_limit_message_also_covers_waiting_list (tests.test_booking_manager.SearchAndHistoryTests.test_seat_count_limit_message_also_covers_waiting_list)
+Asking for too many seats while the show is full explains the limit. ... ok
+test_statistics (tests.test_booking_manager.SearchAndHistoryTests.test_statistics)
+Statistics count seats, confirmed, cancelled and waiting correctly. ... ok
+test_failed_operations_are_not_undoable (tests.test_booking_manager.UndoTests.test_failed_operations_are_not_undoable)
+Errors push nothing on the undo stack. ... ok
+test_multi_level_undo_unwinds_everything (tests.test_booking_manager.UndoTests.test_multi_level_undo_unwinds_everything)
+Repeated undo returns the system to its empty initial state. ... ok
+test_undo_cancellation_returns_promoted_customer_to_front (tests.test_booking_manager.UndoTests.test_undo_cancellation_returns_promoted_customer_to_front)
+The promoted customer goes back to their exact place in the queue. ... ok
+test_undo_cancellation_without_waiting_list (tests.test_booking_manager.UndoTests.test_undo_cancellation_without_waiting_list)
+Undoing a cancellation restores the booking and its seat. ... ok
+test_undo_cancelling_a_waiting_request (tests.test_booking_manager.UndoTests.test_undo_cancelling_a_waiting_request)
+A cancelled waiting request returns to its original queue position. ... ok
+test_undo_confirmed_booking (tests.test_booking_manager.UndoTests.test_undo_confirmed_booking)
+Undoing a booking frees the seat, removes the record and reuses the ID. ... ok
+test_undo_restores_fairness_counter (tests.test_booking_manager.UndoTests.test_undo_restores_fairness_counter)
+After undoing a priority promotion the fairness streak is as before. ... ok
+test_undo_waitlisted_booking (tests.test_booking_manager.UndoTests.test_undo_waitlisted_booking)
+Undoing a waitlisted request removes it from the waiting list. ... ok
+test_undo_with_nothing_to_undo (tests.test_booking_manager.UndoTests.test_undo_with_nothing_to_undo)
+Undo on a fresh system raises NothingToUndoError. ... ok
+test_cancel_with_empty_waiting_list_frees_seat (tests.test_booking_manager.WaitingListTests.test_cancel_with_empty_waiting_list_frees_seat)
+Without anyone waiting the seat simply becomes available. ... ok
+test_cancelling_a_waiting_request (tests.test_booking_manager.WaitingListTests.test_cancelling_a_waiting_request)
+A waiting request can be cancelled; the queue closes the gap. ... ok
+test_fairness_limit_prevents_starvation (tests.test_booking_manager.WaitingListTests.test_fairness_limit_prevents_starvation)
+After 'fairness_limit' priority promotions one NORMAL customer is served. ... ok
+test_full_system_adds_to_waiting_list (tests.test_booking_manager.WaitingListTests.test_full_system_adds_to_waiting_list)
+When every seat is booked, new requests wait without a seat. ... ok
+test_priority_customers_are_served_first_in_priority_order (tests.test_booking_manager.WaitingListTests.test_priority_customers_are_served_first_in_priority_order)
+VIP beats SENIOR beats NORMAL; equal levels are first-come-first-served. ... ok
+test_released_seat_goes_to_first_in_line (tests.test_booking_manager.WaitingListTests.test_released_seat_goes_to_first_in_line)
+Cancellation promotes waiting customers in FIFO order. ... ok
+test_same_priority_level_is_fifo (tests.test_booking_manager.WaitingListTests.test_same_priority_level_is_fifo)
+Two VIPs are served in arrival order. ... ok
+test_waiting_list_view_and_next (tests.test_booking_manager.WaitingListTests.test_waiting_list_view_and_next)
+get_waiting_list shows both lists and who is next. ... ok
+test_book_several_seats_through_the_menu (tests.test_storage_and_cli.CliTests.test_book_several_seats_through_the_menu)
+Typing '1,3' books both seats; Enter + a count auto-assigns; one undo removes a group. ... ok
+test_book_view_report_and_exit_saves (tests.test_storage_and_cli.CliTests.test_book_view_report_and_exit_saves)
+A scripted session books a seat, shows it and saves on exit. ... ok
+test_cancel_promote_and_undo_flow (tests.test_storage_and_cli.CliTests.test_cancel_promote_and_undo_flow)
+Cancel prints the promotion and Undo can reverse it. ... ok
+test_end_of_input_saves_and_exits (tests.test_storage_and_cli.CliTests.test_end_of_input_saves_and_exits)
+Closing stdin (Ctrl-D) leaves cleanly and saves. ... ok
+test_invalid_input_is_reported_not_fatal (tests.test_storage_and_cli.CliTests.test_invalid_input_is_reported_not_fatal)
+Bad menu choice, bad name x3 and unknown booking ID never crash the app. ... ok
+test_booking_ids_must_be_canonical (tests.test_storage_and_cli.LoaderValidationTests.test_booking_ids_must_be_canonical)
+BK1, BK001, BK0, lowercase, padded text ... are rejected (Finding 3). ... ok
+test_cancelled_booking_seat_numbers_validated (tests.test_storage_and_cli.LoaderValidationTests.test_cancelled_booking_seat_numbers_validated) ... ok
+test_contact_limit_is_enforced_against_loaded_records (tests.test_storage_and_cli.LoaderValidationTests.test_contact_limit_is_enforced_against_loaded_records) ... ok
+test_corrupt_files_trigger_recovery_not_a_crash (tests.test_storage_and_cli.LoaderValidationTests.test_corrupt_files_trigger_recovery_not_a_crash)
+A valid-JSON-but-malformed file is backed up and replaced, never a raw TypeError. ... ok
+test_deeply_nested_json_is_a_storage_error (tests.test_storage_and_cli.LoaderValidationTests.test_deeply_nested_json_is_a_storage_error) ... ok
+test_history_fields_validated (tests.test_storage_and_cli.LoaderValidationTests.test_history_fields_validated) ... ok
+test_names_and_contacts_are_fully_validated (tests.test_storage_and_cli.LoaderValidationTests.test_names_and_contacts_are_fully_validated) ... ok
+test_next_booking_number_rules (tests.test_storage_and_cli.LoaderValidationTests.test_next_booking_number_rules)
+Must be a real integer >= 1 - also when there are no bookings (Finding 4). ... ok
+test_numeric_booking_id_must_be_unique (tests.test_storage_and_cli.LoaderValidationTests.test_numeric_booking_id_must_be_unique)
+Two records whose IDs differ only in spelling (BK2 / BK00002) are rejected. ... ok
+test_settings_and_structure_errors (tests.test_storage_and_cli.LoaderValidationTests.test_settings_and_structure_errors) ... ok
+test_the_unmodified_file_loads (tests.test_storage_and_cli.LoaderValidationTests.test_the_unmodified_file_loads) ... ok
+test_unhashable_and_wrong_typed_fields (tests.test_storage_and_cli.LoaderValidationTests.test_unhashable_and_wrong_typed_fields)
+Lists, dicts, numbers, None in text fields -> StorageError (Finding 2). ... ok
+test_corrupt_json_is_backed_up_not_overwritten (tests.test_storage_and_cli.StorageTests.test_corrupt_json_is_backed_up_not_overwritten)
+Broken JSON is kept as .corrupt and a new system starts. ... ok
+test_failed_save_leaves_old_file_intact (tests.test_storage_and_cli.StorageTests.test_failed_save_leaves_old_file_intact)
+Saving into an unwritable location raises StorageError, not a raw OSError. ... ok
+test_inconsistent_data_rejected (tests.test_storage_and_cli.StorageTests.test_inconsistent_data_rejected)
+Two bookings on one seat, bad status or missing keys raise StorageError. ... ok
+test_load_missing_file_raises_and_load_or_create_starts_fresh (tests.test_storage_and_cli.StorageTests.test_load_missing_file_raises_and_load_or_create_starts_fresh)
+Missing file -> StorageError on load, fresh system from load_or_create. ... ok
+test_loaded_system_keeps_working (tests.test_storage_and_cli.StorageTests.test_loaded_system_keeps_working)
+After reload new bookings continue the ID sequence and rules still apply. ... ok
+test_save_and_load_round_trip (tests.test_storage_and_cli.StorageTests.test_save_and_load_round_trip)
+A saved system reloads with identical data, seats and waiting lists. ... ok
+test_heap_empty_raises (tests.test_structures_and_algorithms.HeapTests.test_heap_empty_raises)
+pop/peek on an empty heap raise IndexError. ... ok
+test_heap_pops_in_ascending_order (tests.test_structures_and_algorithms.HeapTests.test_heap_pops_in_ascending_order)
+Random pushes always come out sorted. ... ok
+test_heap_remove_keeps_heap_valid (tests.test_structures_and_algorithms.HeapTests.test_heap_remove_keeps_heap_valid)
+Removing an arbitrary item leaves a valid heap. ... ok
+test_queue_empty_dequeue_raises_and_reusable (tests.test_structures_and_algorithms.QueueTests.test_queue_empty_dequeue_raises_and_reusable)
+Dequeue on empty raises; the queue still works after being emptied. ... ok
+test_queue_insert_sorted_restores_position (tests.test_structures_and_algorithms.QueueTests.test_queue_insert_sorted_restores_position)
+insert_sorted puts a value back at its ordered place (front, middle, end). ... ok
+test_queue_is_first_in_first_out (tests.test_structures_and_algorithms.QueueTests.test_queue_is_first_in_first_out)
+Queue returns items in arrival order. ... ok
+test_queue_remove_head_middle_tail (tests.test_structures_and_algorithms.QueueTests.test_queue_remove_head_middle_tail)
+remove() works for head, middle and tail nodes and keeps the tail valid. ... ok
+test_binary_search_finds_every_element_and_misses (tests.test_structures_and_algorithms.SearchTests.test_binary_search_finds_every_element_and_misses)
+Binary search finds each element of a sorted list and rejects absent values. ... ok
+test_binary_search_with_key (tests.test_structures_and_algorithms.SearchTests.test_binary_search_with_key)
+Binary search can search by a key function. ... ok
+test_linear_search_found_missing_and_all (tests.test_structures_and_algorithms.SearchTests.test_linear_search_found_missing_and_all)
+Linear search returns first index, -1 when absent, and all matches. ... ok
+test_merge_sort_is_stable_and_does_not_mutate_input (tests.test_structures_and_algorithms.SortTests.test_merge_sort_is_stable_and_does_not_mutate_input)
+Equal keys keep original order (also in reverse) and the input is untouched. ... ok
+test_merge_sort_matches_builtin_on_random_data (tests.test_structures_and_algorithms.SortTests.test_merge_sort_matches_builtin_on_random_data)
+Merge sort agrees with Python's sorted() on many random lists. ... ok
+test_stack_empty_pop_and_peek_raise (tests.test_structures_and_algorithms.StackTests.test_stack_empty_pop_and_peek_raise)
+Popping or peeking an empty stack raises IndexError. ... ok
+test_stack_is_last_in_first_out (tests.test_structures_and_algorithms.StackTests.test_stack_is_last_in_first_out)
+Stack pops items in reverse order of pushing. ... ok
+test_bad_contacts_rejected (tests.test_validators.ValidatorTests.test_bad_contacts_rejected)
+Wrong length, letters, leading zero, empty and non-text are rejected. ... ok
+test_bad_names_rejected (tests.test_validators.ValidatorTests.test_bad_names_rejected)
+Empty, too short, digits, symbols, leading punctuation and non-text are rejected. ... ok
+test_booking_id_validation (tests.test_validators.ValidatorTests.test_booking_id_validation)
+IDs are upper-cased; wrong formats are rejected. ... ok
+test_contact_normalised (tests.test_validators.ValidatorTests.test_contact_normalised)
+Spaces, dashes and +91 prefix are accepted and removed. ... ok
+test_country_code_without_plus_is_accepted (tests.test_validators.ValidatorTests.test_country_code_without_plus_is_accepted) ... ok
+test_marks_digits_and_symbols_still_rejected_in_names (tests.test_validators.ValidatorTests.test_marks_digits_and_symbols_still_rejected_in_names) ... ok
+test_name_is_cleaned (tests.test_validators.ValidatorTests.test_name_is_cleaned)
+Extra spaces are collapsed; apostrophes, dots and hyphens are allowed. ... ok
+test_names_in_indian_scripts_and_accents_are_accepted (tests.test_validators.ValidatorTests.test_names_in_indian_scripts_and_accents_are_accepted)
+Combining vowel signs and accents are letters-with-marks, not errors. ... ok
+test_only_valid_mobile_prefixes_accepted (tests.test_validators.ValidatorTests.test_only_valid_mobile_prefixes_accepted) ... ok
+test_priority_validation (tests.test_validators.ValidatorTests.test_priority_validation)
+Priority is case-insensitive and limited to the known levels. ... ok
+test_seat_number_validation (tests.test_validators.ValidatorTests.test_seat_number_validation)
+Numeric strings and ints in range pass; everything else raises InvalidSeatError. ... ok
+
+----------------------------------------------------------------------
+Ran 106 tests in 0.443s
+
+OK
